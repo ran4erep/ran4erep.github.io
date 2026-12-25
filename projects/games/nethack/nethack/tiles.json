@@ -1,0 +1,1 @@
+{"tileSize": 16, "cols": 64, "rows": 37, "total": 2311, "width": 1024, "height": 592, "sections": {"monsters": {"start": 0, "count": 789}, "objects": {"start": 789, "count": 483}, "other": {"start": 1272, "count": 243}, "statues": {"start": 1515, "count": 789}, "decals": {"start": 2304, "count": 7}}}
